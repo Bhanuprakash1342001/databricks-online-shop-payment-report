@@ -1,4 +1,4 @@
-# Online Shop Daily Payment Report
+# Online Retail Data Engineering Pipeline | Databricks, PySpark & Delta Lake
 
 ## 1. Project Overview
 
@@ -81,21 +81,17 @@ landing_volume/
 │   ├── orders.csv
 │   ├── payments.csv
 │   └── refunds.csv
-└── duplicate_test/
-    └── payments_duplicate_upload.csv
-```
 
 ### Gold Volume folder structure
 
-``` text
 gold_volume/
 ├── order_payment_summary/
 └── daily_payment_summary/
-```
+
 
 ## 5. Notebook Execution Order
 
-Run the notebooks in the following order.
+**Run the notebooks in the following order**.
 
   -------------------------------------------------------------------------------------
   Notebook                                          Purpose
